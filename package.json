@@ -1,0 +1,27 @@
+{
+  "name": "leadhunter-extension",
+  "version": "1.0.0",
+  "description": "Chrome extension for detecting and saving business contact info from visited pages",
+  "type": "module",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "icons": "node scripts/generate-icons.js",
+    "lint": "biome check src",
+    "format": "biome format --write src",
+    "check": "biome check --write src",
+    "prepare": "lefthook install"
+  },
+  "dependencies": {
+    "preact": "^10.19.6"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.0",
+    "@preact/preset-vite": "^2.8.1",
+    "@types/chrome": "^0.0.268",
+    "lefthook": "^1.7.0",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.11"
+  }
+}
